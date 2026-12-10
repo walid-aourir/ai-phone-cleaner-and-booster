@@ -482,12 +482,12 @@ a:hover {
 
 .float-badge--top {
   top: 42px;
-  left: -18px;
+  left: -44px;
 }
 
 .float-badge--bottom {
   bottom: 54px;
-  right: -14px;
+  right: -32px;
 }
 
 .badge-dot {
@@ -1106,7 +1106,7 @@ a:hover {
   border-color: rgba(180, 83, 9, 0.28);
 }
 
-.callout strong {
+.callout > strong:first-child {
   display: block;
   margin-bottom: 6px;
   font-family: var(--font-display);
